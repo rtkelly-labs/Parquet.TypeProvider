@@ -6,8 +6,6 @@ Welcome to the technical documentation for `Parquet.TypeProvider`.
 
 1. 📐 [**01 - Architecture & Design**](01-ARCHITECTURE-PLAN.md)
    - High-level architecture, design-time vs runtime assemblies, type erasure, and memory model.
-2. 🗺️ [**02 - Roadmap & Milestones**](02-ROADMAP.md)
-   - Phase-by-phase implementation plan from initial schema parsing to production release.
 3. 🔠 [**03 - Type Mappings Specification**](03-TYPE-MAPPINGS.md)
    - Comprehensive matrix of Parquet physical and logical types mapped to F# types and `option<'T>`.
 4. 🛠️ [**04 - API Design & Usage Patterns**](04-API-DESIGN.md)
