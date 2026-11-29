@@ -11,3 +11,4 @@
 7. **Auto-Merge Enabled**: PRs may enable auto-merge (squash) so they merge automatically once required checks pass.
 8. **Required Status Checks**: The short, stable check identifiers for branch protection are `build` (from `ci.yml`) and `pr-title` (from `pr-title.yml`).
 9. **Script Language Policy**: Automation scripts in `scripts/` MUST use the repository's approved language stack (e.g., C# `.cs` or F# `.fsx` for .NET). Alien scripting runtimes (e.g., `.sh`/`.ps1` everywhere, unauthorized `.py`) are strictly prohibited and gated by CI.
+10. **Docs Say What Is True Now**: Plans, roadmaps and progress stay out of the repository, per the repo-docs standard in `rtkelly-labs/foundations` (`docs/repo-docs.md`).

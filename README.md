@@ -66,7 +66,6 @@ Detailed design documents are located in [`docs/`](docs/):
 
 - 📖 [**Documentation Index**](docs/INDEX.md): Full documentation overview.
 - 📐 [**01 - Architecture & Plan**](docs/01-ARCHITECTURE-PLAN.md): Design-time vs runtime structure, Type Provider SDK integration, and execution pipeline.
-- 🗺️ [**02 - Roadmap & Milestones**](docs/02-ROADMAP.md): Step-by-step milestones from MVP to production release.
 - 🔠 [**03 - Parquet to F# Type Mappings**](docs/03-TYPE-MAPPINGS.md): Parquet physical and logical types mapped to the F# type system.
 - 🛠️ [**04 - API Design**](docs/04-API-DESIGN.md): Surface area design for synchronous, async, streaming, and column-oriented access.
 - ⚡ [**05 - Testing & Benchmarking Strategy**](docs/05-TESTING-AND-BENCHMARKS.md): Multi-scale BenchmarkDotNet suite and validation harness.
